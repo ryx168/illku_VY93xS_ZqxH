@@ -293,6 +293,9 @@ fi
 # the resume stored in R2 and emailed to HR). Idempotent.
 python3 "$(dirname "$0")/rewrite-form.py" "$OUT"
 
+# Language menu (top of every page) + "Hon's" kept untranslated. Idempotent.
+python3 "$(dirname "$0")/add-translator.py" "$OUT"
+
 # Guard 3: every local asset a page references must exist in the export.
 # Counting pages, diffing text, even counting stylesheet LINKS all called a
 # broken export healthy - the links were there and pointed at nothing.
